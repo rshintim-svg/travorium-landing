@@ -1,0 +1,174 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Travorium — Клуб путешествий и дохода</title>
+  <meta name="description" content="Путешествуй выгодно и зарабатывай с международным клубом Travorium" />
+  <style>
+    * { box-sizing: border-box; margin: 0; padding: 0; }
+    body {
+      font-family: Arial, Helvetica, sans-serif;
+      color: #1f2937;
+      line-height: 1.6;
+      background: #ffffff;
+    }
+    header {
+      background: linear-gradient(135deg, #0f766e, #14b8a6);
+      color: white;
+      padding: 80px 20px;
+      text-align: center;
+    }
+    header h1 {
+      font-size: 2.5rem;
+      margin-bottom: 20px;
+    }
+    header p {
+      font-size: 1.2rem;
+      max-width: 700px;
+      margin: 0 auto 30px;
+    }
+    .btn {
+      display: inline-block;
+      background: #ffffff;
+      color: #0f766e;
+      padding: 14px 28px;
+      border-radius: 30px;
+      text-decoration: none;
+      font-weight: bold;
+      transition: 0.3s;
+    }
+    .btn:hover { background: #ecfeff; }
+
+    section {
+      padding: 70px 20px;
+      max-width: 1100px;
+      margin: auto;
+    }
+    .grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+      gap: 30px;
+    }
+    .card {
+      background: #f9fafb;
+      padding: 30px;
+      border-radius: 16px;
+      box-shadow: 0 10px 25px rgba(0,0,0,0.05);
+    }
+    h2 {
+      text-align: center;
+      font-size: 2rem;
+      margin-bottom: 50px;
+    }
+    .card h3 {
+      margin-bottom: 15px;
+      color: #0f766e;
+    }
+    .cta {
+      background: #0f766e;
+      color: white;
+      text-align: center;
+      padding: 80px 20px;
+    }
+    .cta h2 { margin-bottom: 20px; }
+    footer {
+      background: #111827;
+      color: #9ca3af;
+      text-align: center;
+      padding: 30px 20px;
+      font-size: 0.9rem;
+    }
+    form {
+      max-width: 500px;
+      margin: 40px auto 0;
+      display: grid;
+      gap: 15px;
+    }
+    input, button {
+      padding: 14px;
+      border-radius: 10px;
+      border: 1px solid #d1d5db;
+      font-size: 1rem;
+    }
+    button {
+      background: #14b8a6;
+      color: white;
+      border: none;
+      cursor: pointer;
+    }
+    button:hover { background: #0d9488; }
+  </style>
+</head>
+<body>
+
+<header>
+  <h1>Путешествуй чаще. Плати меньше. Зарабатывай.</h1>
+  <p>Travorium — международный клуб путешествий с подписочной моделью и возможностью онлайн-дохода</p>
+  <a href="https://youtu.be/VH3obILdDNc?si=SSMD-1uuCsFk2GL3" class="btn" target="_blank">Получить презентацию</a>
+</header>
+
+<section>
+  <h2>Почему Travorium?</h2>
+  <div class="grid">
+    <div class="card">
+      <h3>Выгодные путешествия</h3>
+      <p>Доступ к закрытым ценам на отели, круизы и поездки по всему миру.</p>
+    </div>
+    <div class="card">
+      <h3>Подписочная система</h3>
+      <p>Модель, которая работает во всем мире и не требует складов, офисов и персонала.</p>
+    </div>
+    <div class="card">
+      <h3>Сообщество</h3>
+      <p>Активное международное комьюнити людей, которые любят путешествия и свободу.</p>
+    </div>
+    <div class="card">
+      <h3>Онлайн-доход</h3>
+      <p>Рекомендательная система: делись клубом и получай вознаграждение.</p>
+    </div>
+  </div>
+</section>
+
+<section>
+  <h2>Путешествия по всему миру</h2>
+  <div class="grid">
+    <div class="card"><img src="https://images.unsplash.com/photo-1507525428034-b723cf961d3e" alt="Мальдивы" style="width:100%; border-radius:12px; margin-bottom:10px;"><p>Мальдивы — бирюзовый океан и виллы над водой</p></div>
+    <div class="card"><img src="https://images.unsplash.com/photo-1502602898657-3e91760cbb34" alt="Париж" style="width:100%; border-radius:12px; margin-bottom:10px;"><p>Франция — романтика Парижа</p></div>
+    <div class="card"><img src="https://images.unsplash.com/photo-1500530855697-b586d89ba3ee" alt="Бали" style="width:100%; border-radius:12px; margin-bottom:10px;"><p>Бали — тропики, йога и перезагрузка</p></div>
+    <div class="card"><img src="https://images.unsplash.com/photo-1526778548025-fa2f459cd5c1" alt="Дубай" style="width:100%; border-radius:12px; margin-bottom:10px;"><p>Дубай — роскошь и современные мегаполисы</p></div>
+  </div>
+</section>
+
+<section>
+  <h2>Кому подойдёт</h2>
+  <div class="grid">
+    <div class="card">✈️ Любителям путешествий</div>
+    <div class="card">💻 Тем, кто ищет онлайн-доход</div>
+    <div class="card">🌍 Семьям и фрилансерам</div>
+    <div class="card">🚀 Предпринимателям и блогерам</div>
+  </div>
+</section>
+
+<section id="form">
+  <h2>Хочешь узнать детали?</h2>
+  <p style="text-align:center; max-width:600px; margin:0 auto;">Оставь контакт — я отправлю тебе презентацию и расскажу, как начать.</p>
+  <form onsubmit="event.preventDefault(); window.location.href='https://youtu.be/VH3obILdDNc?si=SSMD-1uuCsFk2GL3';">
+    <input type="text" placeholder="Ваше имя" required />
+    <input type="email" placeholder="Email" required />
+    <input type="tel" placeholder="Телефон / WhatsApp" />
+    <button type="submit">Получить презентацию</button>
+  </form>
+</section>
+
+<div class="cta">
+  <h2>Путешествия — это новый онлайн-бизнес</h2>
+  <p>Начни сегодня и открой для себя новую модель дохода</p>
+</div>
+
+<footer>
+  <p>© 2026 Travorium Partner Landing. Не является официальным сайтом компании.</p>
+</footer>
+
+</body>
+</html>
